@@ -53,3 +53,4 @@ post verbatim.
 - Best practices for protecting mature trees during a home renovation
 - What ISA certification means and why it matters when hiring an arborist
 - Common signs of pest and disease damage in North Georgia hardwoods
+- How weather and soil type across North Georgia affect tree health
