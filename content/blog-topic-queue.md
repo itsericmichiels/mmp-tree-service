@@ -54,3 +54,4 @@ post verbatim.
 - What ISA certification means and why it matters when hiring an arborist
 - Common signs of pest and disease damage in North Georgia hardwoods
 - How weather and soil type across North Georgia affect tree health
+- Insurance claims after storm tree damage: what documentation you need
